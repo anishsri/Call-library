@@ -32,6 +32,18 @@ CAPTURE_WINDOW_DAYS = 60        # replays usually expire after 2-4 weeks; don't 
 MAX_ATTEMPTS = 6
 
 
+def dump_page(page, name):
+    """Save what a page showed (text, links, screenshot) under debug/ so problems can be diagnosed from the repo."""
+    try:
+        dd = ROOT / "debug"; dd.mkdir(exist_ok=True)
+        links = page.evaluate("[...document.links].map(a=>(a.innerText||'').trim().replace(/\\s+/g,' ').slice(0,80)+' -> '+a.href)")[:300]
+        frames = "\n".join(f.url for f in page.frames)
+        (dd / f"{name}.txt").write_text(f"URL {page.url}\nTITLE {page.title()}\nFRAMES\n{frames}\n\nTEXT\n" + page.inner_text("body")[:15000] + "\n\nLINKS\n" + "\n".join(links))
+        page.screenshot(path=str(dd / f"{name}.jpg"), type="jpeg", quality=55)
+    except Exception as e:
+        print("debug dump failed", e)
+
+
 def log(*a):
     s = " ".join(str(x) for x in a)
     print(s, flush=True)
@@ -109,6 +121,7 @@ def discover(page, tk, url):
         blocks = []
     try:
         (dbg / f"{tk}.html").write_text(page.content())
+        dump_page(page, f"ir-{tk}")
         page.screenshot(path=str(dbg / f"{tk}.png"), full_page=True)
         (dbg / f"{tk}.requests.txt").write_text("\n".join(xhr))
     except Exception:
@@ -277,6 +290,8 @@ def sniff_media(url, workdir):
             if found:
                 break
         page.screenshot(path=str(workdir / "webcast.png"))
+        if not found:
+            dump_page(page, "webcast-" + workdir.name)
         # prefer an HLS master playlist, then a plain audio file, then video
         found = list(dict.fromkeys(found))
         found.sort(key=lambda u: (0 if ".m3u8" in u else 1 if re.search(r"\.(mp3|m4a|aac)", u) else 2, len(u)))

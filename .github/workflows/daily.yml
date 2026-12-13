@@ -65,7 +65,7 @@ jobs:
         run: |
           git config user.name "call-library-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add site/data site/media site/tx site/slides
+          git add site/data site/media site/tx site/slides debug 2>/dev/null || git add site/data site/media site/tx site/slides
           if git diff --cached --quiet; then echo "No changes"; else git commit -q -m "Checker: $(date -u +%F' '%H:%M) update" && git pull -q --rebase origin main && git push; fi
 
       - name: Keep run notes and webcast screenshots
