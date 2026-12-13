@@ -16,9 +16,7 @@
   "title": "Q3 2026 earnings call",
   "kind": "Earnings",
   "co": "Shopify",
-  "id": "shop-2026-11-03-q3-2026-earnings-call",
-  "attempts": 2,
-  "error": "no webcast link found yet"
+  "id": "shop-2026-11-03-q3-2026-earnings-call"
  },
  {
   "tk": "AXON",
@@ -38,8 +36,7 @@
   "co": "TeraWulf",
   "id": "wulf-2026-11-06-q3-2026-earnings-call",
   "page": "https://investors.terawulf.com/news-events/email-alerts",
-  "attempts": 2,
-  "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
+  "webcast": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261106-third-quarter-2026-earnings-conference-call"
  },
  {
   "tk": "ZETA",

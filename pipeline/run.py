@@ -44,6 +44,10 @@ def dump_page(page, name):
         print("debug dump failed", e)
 
 
+class Blocked(RuntimeError):
+    pass
+
+
 def log(*a):
     s = " ".join(str(x) for x in a)
     print(s, flush=True)
@@ -246,7 +250,7 @@ def try_register(frame):
 
 def press_play(frame):
     for sel in ["button[aria-label*='play' i]", ".vjs-big-play-button", "[class*='play' i][role=button]", "button:has-text('Play')",
-                "button:has-text('Listen')", "a:has-text('Replay')", "button:has-text('Replay')", "a:has-text('Listen')"]:
+                "button:has-text('Listen')", "a:has-text('Replay')", "button:has-text('Replay')", "a:has-text('Listen')", "a:has-text('Audio')"]:
         try:
             el = frame.query_selector(sel)
             if el and el.is_visible():
@@ -290,6 +294,8 @@ def sniff_media(url, workdir):
             if found:
                 break
         page.screenshot(path=str(workdir / "webcast.png"))
+        walled = any(re.search(r"captcha|challenge|turnstile", f.url, re.I) for f in page.frames) or \
+            re.search(r"just a moment|access denied|attention required", page.title() or "", re.I)
         if not found:
             dump_page(page, "webcast-" + workdir.name)
         # prefer an HLS master playlist, then a plain audio file, then video
@@ -298,6 +304,8 @@ def sniff_media(url, workdir):
         best = found[0] if found else None
         headers = {"Referer": page.url, "User-Agent": UA, "Cookie": cookie_header(ctx, best) if best else ""}
         br.close()
+    if walled and not best:
+        raise Blocked("the webcast page asks to prove you're a human (CAPTCHA), so it can't be recorded automatically; paste the audio link instead")
     return best, headers
 
 
@@ -495,7 +503,7 @@ def main():
         try:
             process(e)
         except Exception as ex:
-            e["attempts"] = e.get("attempts", 0) + 1
+            e["attempts"] = MAX_ATTEMPTS if isinstance(ex, Blocked) else e.get("attempts", 0) + 1
             e["error"] = str(ex)[:300]
             log(f"  not captured (attempt {e['attempts']}): {ex}")
             traceback.print_exc()
