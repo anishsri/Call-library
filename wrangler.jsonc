@@ -1,0 +1,9 @@
+{
+  // Cloudflare deploys this with `npx wrangler deploy` on every push.
+  "name": "call-library",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./site", "binding": "ASSETS" }
+  // Sync storage: once the KV namespace exists, add its id here:
+  // ,"kv_namespaces": [{ "binding": "STATE", "id": "PASTE_ID" }]
+}

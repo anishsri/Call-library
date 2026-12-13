@@ -7,8 +7,8 @@ A private earnings-call library: a checker finds new calls for your companies ev
 | Part | Where it runs | What it does |
 |---|---|---|
 | `pipeline/run.py` | GitHub Actions, every 6 hours | Reads each company's IR events page, records new webcasts, transcribes with AssemblyAI, saves slides |
-| `site/` | Cloudflare Pages | The app (installable on the iPad home screen, works offline for saved calls) |
-| `functions/api/state.js` | Cloudflare Pages | Keeps listening progress and the queue in sync between devices |
+| `site/` | Cloudflare Workers (static assets) | The app (installable on the iPad home screen, works offline for saved calls) |
+| `worker/index.js` + `wrangler.jsonc` | Cloudflare Workers | Keeps listening progress and the queue in sync between devices |
 
 ## One-time setup
 
