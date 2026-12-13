@@ -16,7 +16,10 @@
   "title": "Q3 2026 earnings call",
   "kind": "Earnings",
   "co": "Shopify",
-  "id": "shop-2026-11-03-q3-2026-earnings-call"
+  "id": "shop-2026-11-03-q3-2026-earnings-call",
+  "webcast": "https://www.shopify.com/investors/quarterly-results/webcast/q3-2026",
+  "attempts": 1,
+  "error": "ASSEMBLYAI_API_KEY secret is missing"
  },
  {
   "tk": "AXON",
@@ -57,6 +60,17 @@
   "id": "rbrk-2026-11-30-q3-fy2027-earnings-call",
   "attempts": 2,
   "error": "no webcast link found yet"
+ },
+ {
+  "tk": "SHOP",
+  "date": "2026-12-01",
+  "title": "UBS Global Technology and AI Conference",
+  "kind": "Conference",
+  "webcast": "https://event.webcasts.com/starthere.jsp?ei=1782725&tp_key=08b33d4ede&tp_special=8",
+  "co": "Shopify",
+  "id": "shop-2026-12-01-ubs-global-technology-and-ai-conference",
+  "attempts": 1,
+  "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
  },
  {
   "tk": "SNOW",
