@@ -1,0 +1,19 @@
+URL https://investors.zetaglobal.com/news-events/events-presentations/default.aspx
+TITLE Just a moment...
+FRAMES
+https://investors.zetaglobal.com/news-events/events-presentations/default.aspx
+https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/s2f6b/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto
+
+TEXT
+investors.zetaglobal.com
+Performing security verification
+
+This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+
+Ray ID: a692080cdaad4840
+Performance and Security by Cloudflare
+Privacy
+
+LINKS
+Cloudflare -> https://www.cloudflare.com/?utm_source=challenge&utm_campaign=m
+Privacy -> https://www.cloudflare.com/privacypolicy/
