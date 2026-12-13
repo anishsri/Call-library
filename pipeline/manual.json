@@ -1,0 +1,25 @@
+[
+  {"tk": "PLTR", "date": "2027-02-01", "title": "Q4 2026 earnings call", "kind": "Earnings", "est": true},
+  {"tk": "GOOGL", "date": "2027-02-03", "title": "Q4 2026 earnings call", "kind": "Earnings", "est": true},
+  {"tk": "NET", "date": "2027-02-09", "title": "Q4 2026 earnings call", "kind": "Earnings", "est": true},
+  {"tk": "SHOP", "date": "2027-02-10", "title": "Q4 2026 earnings call", "kind": "Earnings", "est": true},
+  {"tk": "AXON", "date": "2027-02-23", "title": "Q4 2026 earnings call", "kind": "Earnings", "est": true},
+  {"tk": "SNOW", "date": "2027-02-24", "title": "Q4 FY2027 earnings call", "kind": "Earnings", "est": true},
+  {"tk": "WULF", "date": "2027-02-25", "title": "Q4 2026 earnings call", "kind": "Earnings", "est": true},
+  {"tk": "SNOW", "date": "2027-03-02", "title": "Morgan Stanley TMT Conference", "kind": "Conference", "est": true},
+  {"tk": "DDOG", "date": "2027-03-02", "title": "Morgan Stanley TMT Conference", "kind": "Conference", "est": true},
+  {"tk": "RBRK", "date": "2027-03-11", "title": "Q4 FY2027 earnings call", "kind": "Earnings", "est": true},
+
+  {"tk": "SNOW", "date": "2026-12-09", "title": "Barclays Global Technology Conference", "kind": "Conference"},
+  {"tk": "AXON", "date": "2026-12-09", "title": "Nasdaq London Investor Conference", "kind": "Conference"},
+  {"tk": "SNOW", "date": "2026-12-03", "title": "UBS Technology and AI Conference", "kind": "Conference"},
+  {"tk": "IOT", "date": "2026-12-03", "title": "Q3 FY2027 earnings call", "kind": "Earnings"},
+  {"tk": "SNOW", "date": "2026-12-02", "title": "Q3 FY2027 earnings call", "kind": "Earnings"},
+  {"tk": "AXON", "date": "2026-12-02", "title": "UBS Global Technology and AI Conference", "kind": "Conference"},
+  {"tk": "RBRK", "date": "2026-11-30", "title": "Q3 FY2027 earnings call", "kind": "Earnings"},
+  {"tk": "ZETA", "date": "2026-11-09", "title": "Q3 2026 earnings call", "kind": "Earnings"},
+  {"tk": "WULF", "date": "2026-11-06", "title": "Q3 2026 earnings call", "kind": "Earnings"},
+  {"tk": "AXON", "date": "2026-11-05", "title": "Q3 2026 earnings call", "kind": "Earnings"},
+  {"tk": "SHOP", "date": "2026-11-03", "title": "Q3 2026 earnings call", "kind": "Earnings"},
+  {"tk": "PLTR", "date": "2026-11-02", "title": "Q3 2026 earnings call", "kind": "Earnings", "webcast": "https://palantir.events/palantirearnings-q32026"}
+]

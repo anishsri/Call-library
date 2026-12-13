@@ -1,0 +1,13 @@
+{
+  "SNOW":  {"name": "Snowflake",   "events_url": "https://investors.snowflake.com/events-and-presentations/default.aspx"},
+  "DDOG":  {"name": "Datadog",     "events_url": "https://investors.datadoghq.com/news-events/events-presentations"},
+  "NET":   {"name": "Cloudflare",  "events_url": "https://cloudflare.net/news-and-events/events-and-presentations/default.aspx"},
+  "SHOP":  {"name": "Shopify",     "events_url": "https://www.shopify.com/investors/events"},
+  "PLTR":  {"name": "Palantir",    "events_url": "https://investors.palantir.com/events.html"},
+  "IOT":   {"name": "Samsara",     "events_url": "https://investors.samsara.com/news-and-events/events-and-presentations/default.aspx"},
+  "ZETA":  {"name": "Zeta Global", "events_url": "https://investors.zetaglobal.com/news-events/events-presentations/default.aspx"},
+  "RBRK":  {"name": "Rubrik",      "events_url": "https://ir.rubrik.com/news-events/events-and-presentations/default.aspx"},
+  "AXON":  {"name": "Axon",        "events_url": "https://investor.axon.com/events-and-presentations"},
+  "GOOGL": {"name": "Alphabet",    "events_url": "https://abc.xyz/investor/events/default.aspx"},
+  "WULF":  {"name": "TeraWulf",    "events_url": "https://investors.terawulf.com/news-events/ir-calendar"}
+}

@@ -1,0 +1,80 @@
+name: Daily checker
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours, so new calls are caught well inside their replay window
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Optional: a webcast page or audio file link to capture now"
+        required: false
+      ticker:
+        description: "Ticker for that link (e.g. SNOW)"
+        required: false
+      date:
+        description: "Event date, YYYY-MM-DD"
+        required: false
+      title:
+        description: "Event title (e.g. Q3 FY2027 earnings call)"
+        required: false
+      only:
+        description: "Optional: only check this ticker"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: checker
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg poppler-utils
+          pip install -q -r pipeline/requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Check companies and capture new calls
+        env:
+          ASSEMBLYAI_API_KEY: ${{ secrets.ASSEMBLYAI_API_KEY }}
+          REG_EMAIL: ${{ secrets.REG_EMAIL }}
+          IN_URL: ${{ inputs.url }}
+          IN_TK: ${{ inputs.ticker }}
+          IN_DATE: ${{ inputs.date }}
+          IN_TITLE: ${{ inputs.title }}
+          IN_ONLY: ${{ inputs.only }}
+        run: |
+          ARGS=()
+          if [ -n "$IN_URL" ]; then ARGS+=(--add-url "$IN_URL" --tk "$IN_TK" --date "$IN_DATE" --title "$IN_TITLE"); fi
+          if [ -n "$IN_ONLY" ]; then ARGS+=(--only "$IN_ONLY"); fi
+          python pipeline/run.py "${ARGS[@]}"
+
+      - name: Save results
+        run: |
+          git config user.name "call-library-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/data site/media site/tx site/slides
+          if git diff --cached --quiet; then echo "No changes"; else git commit -q -m "Checker: $(date -u +%F' '%H:%M) update" && git push; fi
+
+      - name: Keep run notes and webcast screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-notes
+          path: |
+            work/summary.txt
+            work/**/webcast.png
+          retention-days: 14
+          if-no-files-found: ignore
