@@ -25,7 +25,7 @@ WEBCAST_HOSTS = re.compile(r"(q4inc\.com|q4cdn|edge\.media-server\.com|media-ser
                            r"brightcove|vimeo\.com|kaltura|event\.webcasts|webcast|wsw\.com|onlinexperiences)", re.I)
 KEYWORDS = re.compile(r"(earnings|results|quarter|\bQ[1-4]\b|fiscal|conference|investor day|analyst day|fireside|webcast|summit|symposium|forum)", re.I)
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec"
-DATE_RE = re.compile(rf"(({MONTHS})\.?\s+\d{{1,2}},?\s+20\d\d)|(20\d\d-\d\d-\d\d)|(\d{{1,2}}/\d{{1,2}}/(20)?\d\d)", re.I)
+DATE_RE = re.compile(rf"(({MONTHS})\.?\s+\d{{1,2}},?\s+20\d\d)|(\d{{1,2}}\s+({MONTHS})\.?,?\s+20\d\d)|(20\d\d-\d\d-\d\d)|(\d{{1,2}}\s*/\s*\d{{1,2}}\s*/\s*(20)?\d\d)", re.I)
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 MIN_AUDIO_SEC = 8 * 60          # anything shorter is a hold-music clip or teaser, not the call
 CAPTURE_WINDOW_DAYS = 60        # replays usually expire after 2-4 weeks; don't keep retrying old events
@@ -47,8 +47,8 @@ def ev_id(e):
 
 
 def parse_date(s):
-    s = s.strip().replace("Sept", "Sep")
-    for f in ("%B %d, %Y", "%B %d %Y", "%b %d, %Y", "%b %d %Y", "%b. %d, %Y", "%Y-%m-%d", "%m/%d/%Y", "%m/%d/%y"):
+    s = re.sub(r"\s*/\s*", "/", s.strip().replace("Sept", "Sep")).replace(".", "")
+    for f in ("%d %B %Y", "%d %b %Y", "%d %B, %Y", "%d %b, %Y", "%B %d, %Y", "%B %d %Y", "%b %d, %Y", "%b %d %Y", "%b. %d, %Y", "%Y-%m-%d", "%m/%d/%Y", "%m/%d/%y"):
         try:
             return dt.datetime.strptime(s, f).date()
         except ValueError:
