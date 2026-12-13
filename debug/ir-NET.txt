@@ -2,7 +2,7 @@ URL https://cloudflare.net/news-and-events/events-and-presentations/default.aspx
 TITLE Just a moment...
 FRAMES
 https://cloudflare.net/news-and-events/events-and-presentations/default.aspx
-https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/am525/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto
+https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/z50n9/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto
 
 TEXT
 cloudflare.net
@@ -10,7 +10,7 @@ Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a692077fa8b0393c
+Ray ID: a6980dedffac2449
 Performance and Security by Cloudflare
 Privacy
 
