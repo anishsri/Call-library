@@ -92,12 +92,28 @@ DISCOVER_JS = r"""
 
 def discover(page, tk, url):
     found = []
+    xhr = []
+    page.on("response", lambda r: xhr.append(f"{r.status} {r.request.resource_type} {r.url[:200]}") if r.request.resource_type in ("xhr", "fetch", "document") else None)
+    dbg = ROOT / "work" / "discover"; dbg.mkdir(parents=True, exist_ok=True)
     try:
-        page.goto(url, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(6000)
+        resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        try:
+            page.wait_for_load_state("networkidle", timeout=20000)
+        except Exception:
+            pass
+        page.wait_for_timeout(3000)
         blocks = page.evaluate(DISCOVER_JS, KEYWORDS.pattern)
+        log(f"  [{tk}] {resp.status if resp else '?'} {page.url} title={page.title()!r} links={page.evaluate('document.links.length')} blocks={len(blocks)}")
     except Exception as e:
         log(f"  [{tk}] could not read {url}: {e}")
+        blocks = []
+    try:
+        (dbg / f"{tk}.html").write_text(page.content())
+        page.screenshot(path=str(dbg / f"{tk}.png"), full_page=True)
+        (dbg / f"{tk}.requests.txt").write_text("\n".join(xhr))
+    except Exception:
+        pass
+    if not blocks:
         return found
     today = dt.date.today()
     for b in blocks:
@@ -442,11 +458,13 @@ def main():
     if not a.no_discover:
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
-            br = p.chromium.launch(); page = br.new_context(user_agent=UA).new_page()
+            br = p.chromium.launch(); ctx = br.new_context(user_agent=UA, viewport={"width": 1280, "height": 900}, locale="en-US")
             for tk, c in COMPANIES.items():
                 if a.only and tk != a.only.upper():
                     continue
+                page = ctx.new_page()
                 events = merge(events, discover(page, tk, c["events_url"]), "ir")
+                page.close()
             br.close()
 
     today = dt.date.today()

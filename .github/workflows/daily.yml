@@ -76,5 +76,6 @@ jobs:
           path: |
             work/summary.txt
             work/**/webcast.png
+            work/discover/**
           retention-days: 14
           if-no-files-found: ignore
