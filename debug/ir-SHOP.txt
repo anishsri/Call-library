@@ -3,7 +3,7 @@ TITLE Investor Events - Shopify
 FRAMES
 https://www.shopify.com/investors/events
 about:blank
-https://gtm.shopify.com/_/service_worker/6c10/sw_iframe.html?origin=https%3A%2F%2Fwww.shopify.com&1p=1
+https://gtm.shopify.com/_/service_worker/6b40/sw_iframe.html?origin=https%3A%2F%2Fwww.shopify.com&1p=1
 
 TEXT
 Skip to Content
