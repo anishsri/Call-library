@@ -18,7 +18,7 @@
   "co": "Shopify",
   "id": "shop-2026-11-03-q3-2026-earnings-call",
   "webcast": "https://www.shopify.com/investors/quarterly-results/webcast/q3-2026",
-  "attempts": 3,
+  "attempts": 4,
   "error": "ASSEMBLYAI_API_KEY secret is missing"
  },
  {
@@ -28,7 +28,7 @@
   "kind": "Earnings",
   "co": "Axon",
   "id": "axon-2026-11-05-q3-2026-earnings-call",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {
@@ -40,7 +40,7 @@
   "id": "wulf-2026-11-06-q3-2026-earnings-call",
   "page": "https://investors.terawulf.com/news-events/email-alerts",
   "webcast": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261106-third-quarter-2026-earnings-conference-call",
-  "attempts": 2,
+  "attempts": 3,
   "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
  },
  {
@@ -50,7 +50,7 @@
   "kind": "Earnings",
   "co": "Zeta Global",
   "id": "zeta-2026-11-09-q3-2026-earnings-call",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {
@@ -60,7 +60,7 @@
   "kind": "Earnings",
   "co": "Rubrik",
   "id": "rbrk-2026-11-30-q3-fy2027-earnings-call",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {
@@ -71,7 +71,7 @@
   "webcast": "https://event.webcasts.com/starthere.jsp?ei=1782725&tp_key=08b33d4ede&tp_special=8",
   "co": "Shopify",
   "id": "shop-2026-12-01-ubs-global-technology-and-ai-conference",
-  "attempts": 3,
+  "attempts": 4,
   "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
  },
  {
@@ -81,7 +81,7 @@
   "kind": "Earnings",
   "co": "Snowflake",
   "id": "snow-2026-12-02-q3-fy2027-earnings-call",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {
@@ -91,7 +91,7 @@
   "kind": "Conference",
   "co": "Axon",
   "id": "axon-2026-12-02-ubs-global-technology-and-ai-conference",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {
@@ -101,7 +101,7 @@
   "kind": "Conference",
   "co": "Snowflake",
   "id": "snow-2026-12-03-ubs-technology-and-ai-conference",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {
@@ -111,7 +111,7 @@
   "kind": "Earnings",
   "co": "Samsara",
   "id": "iot-2026-12-03-q3-fy2027-earnings-call",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {
@@ -121,7 +121,7 @@
   "kind": "Conference",
   "co": "Snowflake",
   "id": "snow-2026-12-09-barclays-global-technology-conference",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {
@@ -131,7 +131,7 @@
   "kind": "Conference",
   "co": "Axon",
   "id": "axon-2026-12-09-nasdaq-london-investor-conference",
-  "attempts": 4,
+  "attempts": 5,
   "error": "no webcast link found yet"
  },
  {

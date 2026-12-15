@@ -2,7 +2,7 @@ URL https://investors.snowflake.com/events-and-presentations/default.aspx
 TITLE Just a moment...
 FRAMES
 https://investors.snowflake.com/events-and-presentations/default.aspx
-https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/iyrub/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto
+https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/rv79x/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto
 
 TEXT
 investors.snowflake.com
@@ -10,7 +10,7 @@ Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a69db976fba5ff01
+Ray ID: a6a5f0d2083135c0
 Performance and Security by Cloudflare
 Privacy
 
