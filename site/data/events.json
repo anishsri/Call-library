@@ -18,7 +18,7 @@
   "co": "Shopify",
   "id": "shop-2026-11-03-q3-2026-earnings-call",
   "webcast": "https://www.shopify.com/investors/quarterly-results/webcast/q3-2026",
-  "attempts": 5,
+  "attempts": 6,
   "error": "ASSEMBLYAI_API_KEY secret is missing"
  },
  {
@@ -40,7 +40,7 @@
   "id": "wulf-2026-11-06-q3-2026-earnings-call",
   "page": "https://investors.terawulf.com/news-events/email-alerts",
   "webcast": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261106-third-quarter-2026-earnings-conference-call",
-  "attempts": 4,
+  "attempts": 5,
   "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
  },
  {
@@ -71,7 +71,7 @@
   "webcast": "https://event.webcasts.com/starthere.jsp?ei=1782725&tp_key=08b33d4ede&tp_special=8",
   "co": "Shopify",
   "id": "shop-2026-12-01-ubs-global-technology-and-ai-conference",
-  "attempts": 5,
+  "attempts": 6,
   "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
  },
  {
