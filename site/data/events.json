@@ -135,6 +135,32 @@
   "error": "no webcast link found yet"
  },
  {
+  "tk": "WULF",
+  "date": "2026-12-17",
+  "title": "Update Conference Call",
+  "kind": "Conference",
+  "webcast": null,
+  "slides_pdf": null,
+  "page": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261217-update-conference-call",
+  "co": "TeraWulf",
+  "id": "wulf-2026-12-17-update-conference-call",
+  "attempts": 1,
+  "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
+ },
+ {
+  "tk": "WULF",
+  "date": "2026-12-17",
+  "title": "Second Quarter 2026 Earnings Conference Call",
+  "kind": "Earnings",
+  "webcast": null,
+  "slides_pdf": null,
+  "page": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261217-update-conference-call",
+  "co": "TeraWulf",
+  "id": "wulf-2026-12-17-second-quarter-2026-earnings-conference-call",
+  "attempts": 1,
+  "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
+ },
+ {
   "tk": "PLTR",
   "date": "2027-02-01",
   "title": "Q4 2026 earnings call",

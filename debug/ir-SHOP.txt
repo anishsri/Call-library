@@ -3,7 +3,7 @@ TITLE Investor Events - Shopify
 FRAMES
 https://www.shopify.com/investors/events
 about:blank
-https://gtm.shopify.com/_/service_worker/6c10/sw_iframe.html?origin=https%3A%2F%2Fwww.shopify.com&1p=1
+https://gtm.shopify.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fwww.shopify.com&1p=1
 
 TEXT
 Skip to Content
@@ -107,24 +107,9 @@ Start for free
 Overview
 Podcasts
 Financials
-Financial Reports
-Quarterly Results
-SEC Filings
-Annual Reports
 News & Events
-Press Releases
-Events
 Governance
-Governance Documents
-Board of Directors
-Committee Composition
 Resources
-Stock Quote & Chart
-Investment Calculator
-Investor FAQs
-Email Alerts
-Log in
-Start for free
 EVENTS
 Spotlight Events
 DECEMBER 1, 2026
@@ -256,27 +241,27 @@ Canvas -> https://www.shopify.com/editions/fall2026?utm_source=homepage&utm_medi
 Pricing -> https://www.shopify.com/pricing
 Enterprise -> https://www.shopify.com/enterprise
 Fall ’26 Edition -> https://www.shopify.com/editions/fall2026
+Start for free -> https://admin.shopify.com/signup?locale=en&language=en&signup_page=https%3A%2F%2Fwww.shopify.com%2Finvestors%2Fevents&signup_types%5B%5D=paid_trial_experience
 Log in -> https://www.shopify.com/login?ui_locales=en
 Start for free -> https://admin.shopify.com/signup?locale=en&language=en&signup_page=https%3A%2F%2Fwww.shopify.com%2Finvestors%2Fevents&signup_types%5B%5D=paid_trial_experience
+Log in -> https://www.shopify.com/login?ui_locales=en
 Start for free -> https://admin.shopify.com/signup?locale=en&language=en&signup_page=https%3A%2F%2Fwww.shopify.com%2Finvestors%2Fevents&signup_types%5B%5D=paid_trial_experience
- -> https://www.shopify.com/
+Overview -> https://www.shopify.com/investors
 Overview -> https://www.shopify.com/investors
 Podcasts -> https://www.shopify.com/investors/podcasts
-Financial Reports -> https://www.shopify.com/investors/financial-reports
-Quarterly Results -> https://www.shopify.com/investors/quarterly-results
-SEC Filings -> https://www.shopify.com/investors/sec-filings
-Annual Reports -> https://www.shopify.com/investors/annual-reports
-Press Releases -> https://www.shopify.com/investors/press-releases
-Events -> https://www.shopify.com/investors/events
-Governance Documents -> https://www.shopify.com/investors/governance-documents
-Board of Directors -> https://www.shopify.com/investors/board-of-directors
-Committee Composition -> https://www.shopify.com/investors/committee-composition
-Stock Quote & Chart -> https://www.shopify.com/investors/stock-information
-Investment Calculator -> https://www.shopify.com/investors/investment-calculator
-Investor FAQs -> https://www.shopify.com/investors/investor-faqs
-Email Alerts -> https://www.shopify.com/investors/email-alerts
-Log in -> https://www.shopify.com/login?ui_locales=en
-Start for free -> https://admin.shopify.com/signup?locale=en&language=en&signup_page=https%3A%2F%2Fwww.shopify.com%2Finvestors%2Fevents&signup_types%5B%5D=paid_trial_experience
+ -> https://www.shopify.com/investors/financial-reports
+ -> https://www.shopify.com/investors/quarterly-results
+ -> https://www.shopify.com/investors/sec-filings
+ -> https://www.shopify.com/investors/annual-reports
+ -> https://www.shopify.com/investors/press-releases
+ -> https://www.shopify.com/investors/events
+ -> https://www.shopify.com/investors/governance-documents
+ -> https://www.shopify.com/investors/board-of-directors
+ -> https://www.shopify.com/investors/committee-composition
+ -> https://www.shopify.com/investors/stock-information
+ -> https://www.shopify.com/investors/investment-calculator
+ -> https://www.shopify.com/investors/investor-faqs
+ -> https://www.shopify.com/investors/email-alerts
 Webcast -> https://event.webcasts.com/starthere.jsp?ei=1782725&tp_key=08b33d4ede&tp_special=8
 Webcast -> https://www.shopify.com/investors/quarterly-results/webcast/q3-2026
 Webcast -> https://cc.webcasts.com/gold006/090826a_js/?entity=117_IGYVK57
