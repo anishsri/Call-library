@@ -144,7 +144,7 @@
   "page": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261217-update-conference-call",
   "co": "TeraWulf",
   "id": "wulf-2026-12-17-update-conference-call",
-  "attempts": 2,
+  "attempts": 3,
   "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
  },
  {
@@ -157,7 +157,7 @@
   "page": "https://investors.terawulf.com/news-events/ir-calendar/detail/20261217-update-conference-call",
   "co": "TeraWulf",
   "id": "wulf-2026-12-17-second-quarter-2026-earnings-conference-call",
-  "attempts": 2,
+  "attempts": 3,
   "error": "webcast page opened but no audio stream appeared (registration or player not handled)"
  },
  {
