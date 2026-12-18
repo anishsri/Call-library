@@ -23,18 +23,6 @@ MEDIA
 IR CALENDAR
 PRESENTATIONS
 EMAIL ALERTS
-Today's Events
-DEC 17, 2026 8:00 AM EST
-Update Conference Call
-
-Replay Information
-
-A telephone replay is available through Thursday, December 31, 2026 at 11:59 PM ET.
-
-Dial-In: (844) 512-2921 or (412) 317-6671
-
-Access ID: 13764309
-
 Upcoming Events
 
 There are no upcoming events scheduled at this time. Sign Up for Email Alerts to receive notices about upcoming events and press releases.
@@ -111,7 +99,6 @@ MEDIA -> https://www.terawulf.com/news/
 IR CALENDAR -> https://investors.terawulf.com/news-events/ir-calendar
 PRESENTATIONS -> https://investors.terawulf.com/news-events/presentations
 EMAIL ALERTS -> https://investors.terawulf.com/news-events/email-alerts
-Update Conference Call -> https://investors.terawulf.com/news-events/ir-calendar/detail/20261217-update-conference-call
 Sign Up for Email Alerts -> https://investors.terawulf.com/news-events/email-alerts
 Update Conference Call -> https://investors.terawulf.com/news-events/ir-calendar/detail/20261217-update-conference-call
 Third Quarter 2026 Earnings Conference Call -> https://investors.terawulf.com/news-events/ir-calendar/detail/20261106-third-quarter-2026-earnings-conference-call
