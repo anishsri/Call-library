@@ -2,7 +2,7 @@ URL https://cloudflare.net/news-and-events/events-and-presentations/default.aspx
 TITLE Just a moment...
 FRAMES
 https://cloudflare.net/news-and-events/events-and-presentations/default.aspx
-https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/yv5vy/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CvP8kQ-sbGXTlG-aVphiv3ZtFgl6KfNkJS8p4y8RoSJm64iMBiBpnUIn0HJZ3cmPRsqQK3yCUmkW32tB_PqvUIujRLubCurbDVwUWMBHebpvBzyiKtwvIHDdVeZ4ypd3dtSCInkX_vjOcF7ok37jIhd52BahsRJtuYyYLGH6WPPefFg7
+https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/6qdy6/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CjYtQS7absJTCsJejy-UTKcmasalm13dvdsiBRDKcW-ZIA25lgSBk0WZsJJUxTKzD0nI0sUgnj6olvgnEMeqkpqns_jXszAMFhKUuLa0jmCxV74qPQY5ycDaG0_XNN4fj90vC-UenBISekdICFhOmS8TdWqM5xjO31HlKKKTCSyr2VxM
 
 TEXT
 cloudflare.net
@@ -10,7 +10,7 @@ Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a6db05766b6d6623
+Ray ID: a6dfa1007fa3c24d
 Performance and Security by Cloudflare
 Privacy
 
