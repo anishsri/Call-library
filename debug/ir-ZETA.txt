@@ -2,7 +2,7 @@ URL https://investors.zetaglobal.com/news-events/events-presentations/default.as
 TITLE Just a moment...
 FRAMES
 https://investors.zetaglobal.com/news-events/events-presentations/default.aspx
-https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/80new/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CrrJSUO4gZrovj7TVL4doOvaBdiOi2rN8k3xmUBlRDWWCXdNC4Lau7S1BZ7YC_GCHheRqmaZmmcJUfOGJB6qLvRubtR7xQT4cOsrJmrJAIlU2dmUmK_L6DDd4lnyaTLqMACTDRvbmSxpxwp2EUbasdR1XvX-eZczRxmlhRv31AEQzaFU
+https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/xppm5/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=Cn_MxcZHxr3A0OoJJ0JeAL6VGb7lVG7B0wI17y_eI2H2o2vwYfnYW9Js_Wc9ySkxFeydXPi2XLWJQBlnGQ790vXlV8FzZn_pKrXDXs5dz6xzjZUV0i3wg9uot31EuHwpCdQMpQj8DwPgmFxhurA3xYD_Tlnf0Zad6kCDxTV98E9_uysK
 
 TEXT
 investors.zetaglobal.com
@@ -10,7 +10,7 @@ Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a6ed6208f831efa4
+Ray ID: a6f00f5c59a67071
 Performance and Security by Cloudflare
 Privacy
 
