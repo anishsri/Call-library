@@ -2,7 +2,7 @@ URL https://investors.snowflake.com/events-and-presentations/default.aspx
 TITLE Just a moment...
 FRAMES
 https://investors.snowflake.com/events-and-presentations/default.aspx
-https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/toy6m/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CgZLE14qQIXPOTmbe7Ck28rG4RE0Sv82zkhq5jqCilt7oHwh53WW75JnqLtut-PJH5k4vXYDvmme_DRMWumOyTVykEbVHUmtutJH3DkL9zBq5tREx78w6se7IUx-gSYumzZEiVvgWSCCDCyZnHlnfISHlybTAHv3PmHnJO4hXagkARIs
+https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/akxnw/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CvBmTgQI6EjQRQyX6o0zOIrjm5DGxPFfFGUd5VxT4L7RdbXd9xaZkvM9uOB_yRblfVVg20rUxCV-VTArTBj5TFkXgWdTK8KR9A6X4909FZn3yxR8rT69093rVMZaBAPV2QB4IwHzwcuoOzuOqybzNtaLjMntvWE1u-F6_Ehp-3aib-O1
 
 TEXT
 investors.snowflake.com
@@ -10,7 +10,7 @@ Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a7034701390803f3
+Ray ID: a705fc234bc8c990
 Performance and Security by Cloudflare
 Privacy
 
