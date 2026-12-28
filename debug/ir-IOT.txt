@@ -2,7 +2,7 @@ URL https://investors.samsara.com/news-and-events/events-and-presentations/defau
 TITLE Just a moment...
 FRAMES
 https://investors.samsara.com/news-and-events/events-and-presentations/default.aspx
-https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bldvo/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CtGyAkZhZXpdGHV9kYgAoRV-_Lkf7lQ1wtGBpidfYPSWT3085Z0dOhFbdlDrBZw-2-35s40kg8qb8Hpt-GcJT1uPVp4RXo0eLbkV81TCtMnZAxmEMNA_-4ZF8OTDGCxGs_krRmJObYKZLq91PuWcuJTeW74-bXDs-DXS89f2nfcrfnNy
+https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/mps8l/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CmeszuftaPq3krAfAuXm2PW620RhNXS9_N5TyNKLanOIUR36eKkrY4AnY9zmItgGgcLzOPaspU4i55HOCs1XAPhsDlDp6ZNvR1aDZ7mZYkApeI-BPpygWr46jbzYXb0qIHCDpA4D6YEezZuQZFNleskpYXbnnGHuz38_kGTK3vMuZs2z
 
 TEXT
 investors.samsara.com
@@ -10,7 +10,7 @@ Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a70bac09cfcda5a1
+Ray ID: a70e72ab99fdec27
 Performance and Security by Cloudflare
 Privacy
 
