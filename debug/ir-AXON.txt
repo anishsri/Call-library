@@ -2,7 +2,7 @@ URL https://investor.axon.com/events-and-presentations
 TITLE Just a moment...
 FRAMES
 https://investor.axon.com/events-and-presentations
-https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/pngmx/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=ClrLNOFXwjCxnh8YD9dCWjelx4CFgEp7I3Xn4NX874NA6uC3cR4KTsLEUTOf6TVnhMX0S-RfoT3RMRV-HgoECQfwDdnPO_qQHuUe4vW4IOv2bWhFHeJr8xJLl2bssfUaAbHpR3c_aeSUKLbE8psbAgQuxIVhnr1KTu47HckBpZQWdRk6
+https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/k1pfq/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CrBlbD-Dt5bjrUb2cL3KH0bIAmf7BXnwdNr5Ytgh1IBhDmFq1Gmy-Uvpglrdm62XZhOttV8UwkXwda_1UsL2l9psBYi4Ztv3xXs0K7SHMN5Su8LDf52lgj3MD-IfneEcXokrnEWDSNGBn-kk4BXLoXtHYECuNSrgGAfUADY0yE-c-MMJ
 
 TEXT
 investor.axon.com
@@ -10,7 +10,7 @@ Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a7340b37bd22ad6a
+Ray ID: a7378ef92de1f6da
 Performance and Security by Cloudflare
 Privacy
 
